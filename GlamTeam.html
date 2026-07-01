@@ -1,0 +1,150 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Tiago's birthday</title>
+    <link rel="stylesheet" href="GlamTeam.css">
+    <link rel="icon" type="image/jpg" href="./Imagens/LogoTiago40th.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<script>
+function mostrarInfo(tipo) {
+    const infoBox = document.getElementById('infoBox');
+    let conteudo = '';
+
+    switch(tipo) {
+        case 'gifts':
+                conteudo = `
+                    <h2> GIFTS & BIRTHDAY CARDS</h2>
+                    <p>Tiago sincerely appreciates the thoughtfulness of guests who wish to give a gift during the celebrations; however, 
+                        the delivery of any items of value will not be permitted. In April, Tiago will announce a nonprofit organization, 
+                        and guests will have the opportunity to make direct donations to the selected cause as an alternative. Birthday cards are always welcome and truly appreciated.<br></p>
+                        <a href="GiftSuggestions.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+        case 'guia':
+                conteudo = `
+                    <h2>SUGGESTED SEVEN-DAY RIO ITINERARY</h2>
+                    <p><i>"This suggestive seven-day itinerary is designed for first-time visitors or those planning a longer stay before the weekend festivities. 
+                        We highly suggest international guests located in the United States return back home no later than Monday, June 2nd, to  avoid World Cup higher air ticket prices. "</i><br> - 
+                        <b>Tiago Mazzotti</b></p>
+                         <a href="./Gui7days.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+            case 'trajes':
+                conteudo = `
+                    <h2>DRESS CODE </h2>
+                    <p>“"The greatest lesson learned as an Event Producer is the ability to transform an occasion into a narrative with themes, 
+                        costumes, and lifelong memories. The dress code is an essential part of creating something unique and exclusive. 
+                        Black tie with Tropical Inspirations was my choice so that all guests could elevate their creative side, step out of their 
+                        comfort zone, and transform the atmosphere into a unique moment on a glamorous night in the tropical winter in Rio de Janeiro."
+                        <br> - <b>Tiago Mazzotti.</b> </p>
+                        <a href="DressCode.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+            case 'kit':
+                conteudo = `
+                    <h2>TRAVEL KIT - HOTELS & DISCOUNTS</h2>
+                    <p>"The Travel Kit was designed to help everyone plan their trip to Rio de Janeiro effectively, 
+                        with exclusive discounts for my guests. The Fairmont Rio hotel offers the biggest discount because 
+                        it’s producing the main event on Saturday, May 30th. A selection of four-star hotels in the Ipanema neighborhood 
+                        (near the event) is also part of our selection for a democratic portfolio.”<br> - <b>Tiago Mazzotti</b></p>
+                        <a href="KitTraveler.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+            case 'rsvp':
+                conteudo = `
+                    <h2>CONFIMATION OF ATTEDANCE</h2>
+                    <p>Please fill out the form below to confirm your attendance at the event.</p>
+                    <a href="rsvp.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+            case 'calendario':
+                conteudo = `
+                    <h2>EVENT DATES</h2>
+                    <p>"The weekend between May 29th and 31st is packed with festivities beyond the Saturday night Black Tie party at the Fairmont Rio. 
+                        I hope everyone has the opportunity to join us for a casual gathering at Sugarloaf Mountain to kick off the celebrations on Friday 
+                        afternoon and cure their hangovers with mimosas, bloody marys, and drag queens for a fun brunch on Sunday."<br>- <b>Tiago Mazzotti</b></p>
+                    <a href="Calendar.html">
+                            <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                        </a>
+                `;
+                break;
+            case 'seguranca':
+            conteudo = `
+                <h2>TIP FOR YOUR SAFETY AND THAT OF OTHER GUESTS</h2>
+                <p><i>Rio de Janeiro is the second-most-populous city in Brazil, known for its stunning natural setting, vibrant culture and iconic landmarks. It’s extremely important to adapt your travel awareness due to its complex socio-economic contrast and safe district boundaries.</i><br>- <b>Tiago Mazzotti</b></p>
+                <a href="Safety.html">
+                        <button class="menu-btn" style="margin-top: 10px;">See more details</button>
+                    </a>
+            `;
+            break; 
+    }
+
+    infoBox.innerHTML = conteudo;
+    infoBox.style.display = 'block';
+}
+</script>
+
+    
+</head>
+<body>
+
+    <a href="./index.html"><img src="./Imagens/LogoTiagoTransparente.png" alt="Logo do Tiago 40th" class="logo"></a>
+    <div class="menu-container">
+        <a href="./FestDesc.html"><button class="menu-btn" onclick="mostrarInfo('DescFest')">MAIN SITE</button></a>
+        <button class="menu-btn" onclick="mostrarInfo('kit')">TRAVEL KIT - HOTELS & DISCOUNTS</button>
+        <button class="menu-btn" onclick="mostrarInfo('rsvp')">RSVP</button>
+        <button class="menu-btn" onclick="mostrarInfo('calendario')">EVENT DATES</button>
+        <button class="menu-btn" onclick="mostrarInfo('trajes')">DRESS CODE</button>
+        <button class="menu-btn" onclick="mostrarInfo('seguranca')">SAFETY TIPS</button>
+        <button class="menu-btn" onclick="mostrarInfo('guia')">7 DAYS IN RIO (GUIDE)</button>
+        <button class="menu-btn" onclick="mostrarInfo('gifts')">GIFTS & BIRTHDAY CARDS</button>
+    </div>
+
+    <div id="infoBox" class="info-area"></div>
+<div class="cabecalho">
+        <p style="text-align: left;">Dear Guests,</p>
+        <p>We are pleased to introduce our official Glam Team (Hair & Make-up),
+             led by the exceptionally talented beauty artist Laura Peres, also known as “Laurão.”
+              Renowned in Brazil’s beauty industry, Laura is celebrated for her commitment to diversity
+               and her work at the highest level of artistry.
+        </p>
+    </div>
+    <div class="cabecalho">
+        <p>Laura will be coordinating a team of professionals across three service tiers:<br><br>
+        <li style="text-align: left;"><b>PREMIUM</b> (High-End Pricing): Top-tier beauty artists with exclusive portfolios, including international celebrities and editorial work, personally selected by Laura Peres.</li>
+        <li style="text-align: left;"><b>MODERATE</b> (Industry Standard Pricing): Highly experienced local beauty artists with established careers, also selected by Laura Peres.</li>
+        <li style="text-align: left;"><b>VALUE</b> (Accessible Pricing): Talented emerging artists specializing in current beauty trends, carefully chosen by Laura Peres.</li>
+        </p>
+    </div>
+    <div class="cabecalho">
+        <p>To book your Glam Team, please contact Laura Peres via Email at <a href="mailto:beauty.tiago40@gmail.com" target="_blank" style="color: lightblue; white-space: nowrap;">beauty.tiago40@gmail.com</a> and include the following information:</p>
+        <li style="text-align: left;">Your hotel or Airbnb full address</li>
+        <li style="text-align: left;">The number of people at your location requesting hair and/or make-up services</li>
+        <li style="text-align: left;">Include men interested in grooming/make-up (e.g., under-eye correction, skin touch-ups for a red-carpet-ready look)</li>
+        <li style="text-align: left;">Your preferred budget tier: Premium, Moderate, or Value</li>
+        <p>Once you submit this information, Laura will provide pricing and availability directly.</p>
+    </div>
+    <div class="cabecalho">
+        <h3>Important Notes:</h3>
+        <li style="text-align: left;">We strongly recommend booking your Glam Team as early as possible to ensure availability.</li>
+        <li style="text-align: left;">You are also welcome to hire your own glam team independently, with no obligation to use Laura Peres’ team.</li>
+        <br>
+        <p>CONTACT: LAURA PERES </p> 
+        <p>Email: <a href="mailto:beauty.tiago40@gmail.com" target="_blank" style="color: lightblue; white-space: nowrap;">beauty.tiago40@gmail.com</a></p>
+    </div>
+</body>
+</html>

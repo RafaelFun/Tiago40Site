@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Aniversario do Tiago</title>
+    <link rel="stylesheet" href="FestDesc.css">
+    <link rel="icon" type="image/jpg" href="./Imagens/LogoTiago40th.jpg">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<script>
+function mostrarInfo(tipo) {
+    const infoBox = document.getElementById('infoBox');
+    let conteudo = '';
+
+    switch(tipo) {
+        case 'gifts':
+                conteudo = `
+                    <h2>PRESENTES & CARTÕES</h2>
+                    <p>O aniversariante agradece imensamente o carinho dos convidados que desejarem presenteá-lo durante as festividades; 
+                        no entanto, a entrega de qualquer artigo de valor não será permitida. No mês de abril, Tiago anunciará uma ONG, e os convidados 
+                        terão a oportunidade de realizar doações diretamente ao projeto como alternativa. Cartões de aniversário serão sempre muito bem-vindos e apreciados.<br></p>
+                        <a href="SugestaoPresente.html">
+                            <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                        </a>
+                `;
+                break;
+        case 'guia':
+            conteudo = `
+                <h2>SUGESTÃO DE ROTEIRO PARA SETE DIAS NO RIO (Guia)</h2>
+                <p><i>“Esta recomendação de roteiro de sete dias foi elaborada para visitantes de primeira viagem ou para aqueles que planejam uma estadia mais 
+                    longa antes das festividades do fim de semana. Recomendamos que os hóspedes internacionais que residem nos Estados Unidos retornem para 
+                    casa até segunda-feira, 2 de maio, para evitar os preços mais altos das passagens aéreas para a Copa do Mundo.”</i><br> - 
+                    <b>Tiago Mazzotti</b></p>
+                     <a href="./Guia7Dias.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+        case 'trajes':
+            conteudo = `
+                <h2>DRESS CODE </h2>
+                <p><i>“O maior aprendizado como Produtor de Eventos é a habilidade de transformar uma ocasião em uma narrativa com temas, fantasias e 
+                    recordações para o resto da vida. O dress code é uma parte essencial para criar algo único e memorável. O black tie com Inspirações 
+                    Tropicais foi a minha escolha para que todos os convidados possam despertar o seu lado criativo, sair da zona de conforto e transformar o 
+                    ambiente em um momento único, em uma noite de glamour no inverno tropical no Rio de Janeiro.”</i>
+                     <br> - <b>Tiago Mazzotti.</b> </p>
+                     <a href="Trajes.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+        case 'kit':
+            conteudo = `
+                <h2>KIT VIAGEM - HOTÉIS & DESCONTOS</h2>
+                <p><i>“O Kit Viagem foi elaborado para que todos possam planejar sua viagem para o Rio de Janeiro de maneira eficaz e com descontos exclusivos 
+                    para meus convidados. O hotel Fairmont Rio oferece o maior desconto por produzir o evento principal do sábado, 30 de maio. Uma seleção de 
+                    hotéis quatro estrelas em Ipanema, bairro próximo ao evento, também faz parte da nossa seleção para opções democráticas.”</i>
+                    <br> - <b>Tiago Mazzotti</b></p>
+                     <a href="KitViagem.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+        case 'rsvp':
+            conteudo = `
+                <h2>CONFIRMAÇÃO DE PRESENÇA</h2>
+                <p>Preencha o formulário abaixo para confirmar sua presença no evento.</p>
+                <a href="ConfirmarPresenca.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+        case 'calendario':
+            conteudo = `
+                <h2>PROGRAMAÇÃO (DATAS E HORÁRIOS)</h2>
+                <p><i>“O final de semana entre os dias 29 e 31 de maio está reservado para diversas festividades além da festa Black Tie no 
+                    sábado à noite no Fairmont Rio. Espero que todos tenham a oportunidade de participar de um encontro casual no Pão de Açúcar para 
+                    iniciar as celebrações na sexta-feira à tarde e curar a ressaca com mimosas, bloody marys e drag queens no 
+                    domingo para um divertido brunch.”</i><br>- <b>Tiago Mazzotti</b></p>
+                <a href="Calendario.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+        case 'seguranca':
+            conteudo = `
+                <h2>DICA PARA SUA SEGURANÇA E DOS OUTROS CONVIDADOS</h2>
+                <p><i>"O Rio de Janeiro é a segunda cidade mais populosa do Brasil, conhecida por sua natureza deslumbrante, cultura vibrante e monumentos emblemáticos. É extremamente importante adaptar sua estratégia de viagem devido ao seu complexo contraste socioeconômico e aos limites seguros de seus bairros."</i><br>- <b>Tiago Mazzotti</b></p>
+                <a href="DicasSeguranca.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;    
+            case 'cabelo':
+            conteudo = `
+                <h2>LISTA DE PROFICIONAIS PARA CABELO E MAKE UP</h2>
+                <p><i>Lista de profissionais para cabelo e make up estarão disponíveis neste site para consulta e agendamento após dia 15 de Março de 2026</i><br></p>
+                <a href="Cabelo_Maquiagem.html">
+                        <button class="menu-btn" style="margin-top: 10px;">Veja mais detalhes</button>
+                    </a>
+            `;
+            break;
+    }
+
+    infoBox.innerHTML = conteudo;
+    infoBox.style.display = 'block';
+}
+</script>
+
+    
+</head>
+<body>
+    
+    <a href="./index.html"><img src="./Imagens/LogoTiagoTransparente.png" alt="Logo do Tiago 40th" class="logo"></a>
+
+    <div class="menu-container">
+        <button class="menu-btn" onclick="mostrarInfo('kit')">KIT VIAGEM - HOTÉIS & DESCONTOS</button>
+        <button class="menu-btn" onclick="mostrarInfo('rsvp')">CONFIRMAR PRESENÇA</button>
+        <button class="menu-btn" onclick="mostrarInfo('calendario')">PROGRAMAÇÃO (DATAS E HORÁRIOS)</button>
+        <button class="menu-btn" onclick="mostrarInfo('trajes')">DRESS CODE</button>
+        <button class="menu-btn" onclick="mostrarInfo('seguranca')">DICAS DE SEGURANÇA</button>
+        <button class="menu-btn" onclick="mostrarInfo('guia')">7 DIAS NO RIO (GUIA)</button>
+        <button class="menu-btn" onclick="mostrarInfo('cabelo')">GLAM TEAM (CABELO & MAKE-UP)</button>
+        <button class="menu-btn" onclick="mostrarInfo('gifts')"> PRESENTES & CARTÕES</button>
+    </div>
+<div id="infoBox" class="info-area"></div>
+
+
+    <div class="cabecalho">
+        <h2>Bem-vindo à Celebração de 40 Anos do Tiago Mazzotti!</h2>
+        <p><i>“Este site foi criado para que todos os convidados ao redor do mundo tenham acesso a todas as informações necessárias para <b>planejar sua viagem 
+            de forma segura e eficaz</b> durante as minhas celebrações de 40 anos de vida na cidade maravilhosa do Rio de Janeiro! <br>
+            Não importa se você deseja planejar apenas um final de semana ou uma semana inteira, tudo foi elaborado com muito carinho para uma grande 
+            homenagem ao meu país de origem e a todos que fazem parte da minha história até hoje. Não se esqueçam de confirmar presença no RSVP! See you in Rio!”</i> - Tiago Mazzotti. 
+</p> 
+    </div>
+    <div class="SobreRio">
+        <h2>SOBRE O RIO </h2>
+        <p>A cidade do Rio de Janeiro foi escolhida para esta celebração por ser o cartão-postal internacional do Brasil. Muitos dos nossos convidados terão o 
+            privilégio de vivenciar o nosso país pela primeira vez. O Rio é a cidade que mais exporta a diversidade brasileira com destaques em sua beleza 
+            natural, música, culinária, cultura e popularidade, desde os famosos filmes de Hollywood até grandes eventos internacionais que atraem  milhares de 
+            espectadores para a praia de Copacabana. Os anos de 2024 e 2025 foram marcados por algo inédito: o maior número de visitantes estrangeiros 
+            já registrados na história da cidade. Sabemos dos desafios de segurança que o Brasil tem enfrentado nas últimas décadas, e tudo será planejado 
+            para que a experiência seja a mais positiva possível, com um complexo plano de segurança e de conforto para todos os convidados.</p>
+    </div>
+
+
+
+
+
+
+</body>
+</html>
